@@ -17,7 +17,7 @@ Evidence-based resume optimization and job-description matching.
 
 **第一次使用可以这样试**　用[合成简历和 JD](examples/README.md)试跑一次，挑一个被扣分的要求，对照报告列出的原文行号，再决定要补证据还是改写表述。
 
-**一键安装 / MCP：** `uvx --from "git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp" jd-resume-match-mcp` ｜ `npx skills add ouxxyy/ouba-classmate --skill jd-resume-match`
+**一键安装 / MCP：** `uvx jd-resume-match-mcp`（[PyPI 官方包](https://pypi.org/project/jd-resume-match-mcp/)） ｜ `npx skills add ouxxyy/ouba-classmate --skill jd-resume-match`
 
 **开始使用：** [安装 Skill / MCP](#quick-start) · [看合成案例](examples/README.md)。
 
@@ -152,11 +152,7 @@ git clone https://github.com/ouxxyy/jd-resume-match.git ~/.claude/skills/jd-resu
   "mcpServers": {
     "jd-resume-match": {
       "command": "uvx",
-      "args": [
-        "--from",
-        "git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp",
-        "jd-resume-match-mcp"
-      ]
+      "args": ["jd-resume-match-mcp"]
     }
   }
 }

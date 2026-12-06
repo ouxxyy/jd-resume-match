@@ -16,8 +16,8 @@
 # 1. Install as an Agent Skill (Claude Code / Cursor / Codex)
 npx skills add ouxxyy/ouba-classmate --skill jd-resume-match
 
-# 2. Run Local Stdio MCP Server directly via uvx (zero third-party dependencies)
-uvx --from "git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp" jd-resume-match-mcp --self-test
+# 2. Run Local Stdio MCP Server directly via uvx (published on PyPI, zero third-party dependencies)
+uvx jd-resume-match-mcp --self-test
 ```
 
 ### Claude Desktop / Cursor MCP Config
@@ -27,11 +27,7 @@ uvx --from "git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp" jd-r
   "mcpServers": {
     "jd-resume-match": {
       "command": "uvx",
-      "args": [
-        "--from",
-        "git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp",
-        "jd-resume-match-mcp"
-      ]
+      "args": ["jd-resume-match-mcp"]
     }
   }
 }
