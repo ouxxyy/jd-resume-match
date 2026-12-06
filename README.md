@@ -3,8 +3,8 @@
 <p align="center">
   <a href="README_EN.md">🌐 English README</a> ·
   <a href="https://albertou.redboook.cn/tools/resume-jd-check.html?utm_source=github&utm_medium=jd_resume_readme">📝 免费在线简历 JD 自检</a> ·
-  <a href="https://ouxxyy.github.io/ouba-classmate/resume-check/">📘 10 岗位简历证据自检库</a> ·
-  <a href="https://ouxxyy.github.io/ouba-classmate/radar/">📡 职势雷达（实时雇主在招）</a> ·
+  <a href="https://oubacareer.com/resume-check/">📘 10 岗位简历证据自检库</a> ·
+  <a href="https://oubacareer.com/radar/">📡 职势雷达（实时雇主在招）</a> ·
   <a href="https://github.com/ouxxyy/ouba-classmate">⭐ 合集主仓 ouba-classmate</a>
 </p>
 

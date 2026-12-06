@@ -3,8 +3,8 @@
 <p align="center">
   <a href="README.md">🇨🇳 中文文档</a> ·
   <a href="https://albertou.redboook.cn/tools/resume-jd-check.html">🌐 Free Online Checker</a> ·
-  <a href="https://ouxxyy.github.io/ouba-classmate/resume-check/">📝 10 Role Checklists</a> ·
-  <a href="https://ouxxyy.github.io/ouba-classmate/en/benchmark/">📊 12-Repo Benchmark</a> ·
+  <a href="https://oubacareer.com/resume-check/">📝 10 Role Checklists</a> ·
+  <a href="https://oubacareer.com/en/benchmark/">📊 12-Repo Benchmark</a> ·
   <a href="https://github.com/ouxxyy/ouba-classmate">⭐ Main Suite (ouba-classmate)</a>
 </p>
 
@@ -45,5 +45,5 @@ uvx --from "git+https://github.com/ouxxyy/jd-resume-match#subdirectory=mcp" jd-r
 
 ## 🔗 Related Open-Source Career Tools
 - **Voice AI Mock Interviewer (Free Online Demo)**: [interview.redboook.cn](https://interview.redboook.cn/en/) · [GitHub](https://github.com/ouxxyy/ai-interviewer)
-- **Live Career Intelligence Radar**: [ouxxyy.github.io/ouba-classmate/radar/](https://ouxxyy.github.io/ouba-classmate/radar/)
+- **Live Career Intelligence Radar**: [ouxxyy.github.io/ouba-classmate/radar/](https://oubacareer.com/radar/)
 - **Full Agent Skills Suite**: [ouxxyy/ouba-classmate](https://github.com/ouxxyy/ouba-classmate)
