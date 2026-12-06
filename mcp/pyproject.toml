@@ -17,7 +17,7 @@ dependencies = []
 
 [project.urls]
 Homepage = "https://oubacareer.com/"
-Documentation = "https://oubacareer.com/resume-match/"
+Documentation = "https://oubacareer.com/resume-check/"
 Repository = "https://github.com/ouxxyy/jd-resume-match"
 
 [project.scripts]
