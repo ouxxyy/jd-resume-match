@@ -1,5 +1,13 @@
 # AI简历优化大师（jd-resume-match）｜简历与 JD 匹配及证据审查
 
+<p align="center">
+  <a href="README_EN.md">🌐 English README</a> ·
+  <a href="https://albertou.redboook.cn/tools/resume-jd-check.html?utm_source=github&utm_medium=jd_resume_readme">📝 免费在线简历 JD 自检</a> ·
+  <a href="https://ouxxyy.github.io/ouba-classmate/resume-check/">📘 10 岗位简历证据自检库</a> ·
+  <a href="https://ouxxyy.github.io/ouba-classmate/radar/">📡 职势雷达（实时雇主在招）</a> ·
+  <a href="https://github.com/ouxxyy/ouba-classmate">⭐ 合集主仓 ouba-classmate</a>
+</p>
+
 <!-- discovery:start -->
 ## Claude 简历优化与中文 JD 匹配
 

@@ -1,0 +1,37 @@
+name: Publish jd-resume-match-mcp to PyPI
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+jobs:
+  pypi-publish:
+    name: 构建并发布 jd-resume-match-mcp 到 PyPI
+    runs-on: ubuntu-latest
+    environment:
+      name: pypi
+      url: https://pypi.org/p/jd-resume-match-mcp
+    permissions:
+      id-token: write
+      contents: read
+
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 安装 uv
+        uses: astral-sh/setup-uv@v5
+
+      - name: 运行 MCP 自检测试
+        working-directory: mcp
+        run: uv run --no-project python -m jd_resume_match_mcp.server --self-test
+
+      - name: 构建 wheel 与 sdist
+        working-directory: mcp
+        run: uv build
+
+      - name: 通过 OIDC Trusted Publishing 发布到 PyPI
+        uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          packages-dir: mcp/dist/
