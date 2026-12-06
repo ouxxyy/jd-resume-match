@@ -16,7 +16,8 @@ keywords = ["mcp", "resume", "job-description", "career", "chinese", "claude-ski
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/ouxxyy/ouba-classmate"
+Homepage = "https://oubacareer.com/"
+Documentation = "https://oubacareer.com/resume-match/"
 Repository = "https://github.com/ouxxyy/jd-resume-match"
 
 [project.scripts]
