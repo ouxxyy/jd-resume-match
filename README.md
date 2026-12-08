@@ -26,6 +26,17 @@ Evidence-based resume optimization and job-description matching.
 [按任务浏览欧八同学的全部工具](https://github.com/ouxxyy/ouba-classmate#按需求找)；如果本项目有帮助，欢迎收藏当前仓库。
 <!-- discovery:end -->
 
+<!-- facts:start -->
+### 30 秒速览（At a Glance · 更新于 2026-12-08）
+
+| 维度 | 真实能力与边界 |
+| --- | --- |
+| 核心产出 | 确定性规则可复算评分 + 原文行号（`L1..Ln`）证据核对 + 结构建议 + 离线 HTML 报告（不编造经历、不做 PDF 视觉排版） |
+| 零依赖 MCP | `uvx jd-resume-match-mcp`（PyPI 官方包，纯本地 stdio 运行，简历不上传第三方） |
+| 免安装在线版 | [浏览器本地简历 × JD 自检器](https://albertou.redboook.cn/tools/resume-jd-check.html?utm_source=github&utm_medium=readme_facts) · [10 类岗位证据自检库](https://oubacareer.com/resume-check/) |
+| 开源协议与收藏 | MIT 开源；觉得有用欢迎点右上角 ★ Star，或终端执行 `gh api -X PUT /user/starred/ouxxyy/jd-resume-match` |
+<!-- facts:end -->
+
 <!-- hero:start -->
 
 <p>
