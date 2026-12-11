@@ -156,7 +156,7 @@ git clone https://github.com/ouxxyy/jd-resume-match.git ~/.claude/skills/jd-resu
 
 ### 方式二：作为 MCP Server 一键接入（Claude Desktop / Claude Code / Cursor / Codex）
 
-本仓库提供零依赖、纯本地运行的 MCP Server（见 [`mcp/`](mcp/) 与 [`server.json`](server.json)，命名空间 `io.github.ouxxyy/jd-resume-match`），只暴露 `match_resume(jd, resume)` 工具，返回按 `jd-match-rubric/0.1.0` 公式复算的分数、逐条 JD 要求的简历原文行号证据引用（`L1..Ln`）、缺口清单与 A/B/C 三版本岗位打招呼语草稿：
+本仓库提供零依赖、纯本地运行的 MCP Server（见 [`mcp/`](mcp/) 与 [`server.json`](server.json)，命名空间 `io.github.ouxxyy/jd-resume-match`），提供 3 个 AI职场雷达公开查询工具，另有完全离线的 `match_resume(jd, resume)` 工具，返回按 `jd-match-rubric/0.1.0` 公式复算的分数、逐条 JD 要求的简历原文行号证据引用（`L1..Ln`）、缺口清单与 A/B/C 三版本岗位打招呼语草稿：
 
 ```json
 {

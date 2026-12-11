@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """jd-resume-match MCP Server（stdio JSON-RPC 2.0）。
 
-只暴露一个核心工具：`match_resume(jd, resume)`
+本地评分工具：`match_resume(jd, resume)`
 输出：按 `jd-match-rubric/0.1.0` 公式确定性复算的匹配分数、逐条 JD 要求的简历原文行号证据引用与证据缺口清单。
-安全承诺：纯本地计算，零网络请求，不上传任何简历或 JD 数据。
+简历评分全程本地。雷达工具只下载固定的公开数据文件。
 """
 
 from __future__ import annotations
@@ -14,6 +14,7 @@ import math
 import re
 import sys
 from typing import Any
+from . import __version__, radar
 
 RUBRIC_VERSION = "jd-match-rubric/0.1.0"
 WEIGHTS = {"core": 3, "bonus": 1}
@@ -280,7 +281,7 @@ def handle_rpc(msg: dict[str, Any]) -> dict[str, Any] | None:
                 "capabilities": {"tools": {}},
                 "serverInfo": {
                     "name": "io.github.ouxxyy/jd-resume-match",
-                    "version": "0.1.0",
+                    "version": __version__,
                 },
             },
         }
@@ -292,12 +293,19 @@ def handle_rpc(msg: dict[str, Any]) -> dict[str, Any] | None:
         return {
             "jsonrpc": "2.0",
             "id": msg_id,
-            "result": {"tools": [TOOL_SPEC]},
+            "result": {"tools": [TOOL_SPEC, *radar.TOOLS]},
         }
     if method == "tools/call":
         params = msg.get("params") or {}
         name = params.get("name")
         arguments = params.get("arguments") or {}
+        if isinstance(name,str) and name in radar.ENDPOINTS:
+            try:
+                payload = json.dumps(radar.query(name,arguments), ensure_ascii=False)
+                failed = False
+            except (ValueError, OSError, KeyError) as exc:
+                payload, failed = f"雷达查询失败：{exc}", True
+            return {"jsonrpc":"2.0", "id":msg_id, "result":{"isError":failed, "content":[{"type":"text","text":payload}]}}
         if name != "match_resume":
             return {
                 "jsonrpc": "2.0",

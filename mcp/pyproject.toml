@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "jd-resume-match-mcp"
-version = "0.1.0"
+version = "0.2.0"
 description = "基于证据引用与 jd-match-rubric/0.1.0 可复算评分规则的中文简历 vs JD 匹配 MCP Server（纯本地运行，零网络上传）"
 readme = "README.md"
 requires-python = ">=3.9"

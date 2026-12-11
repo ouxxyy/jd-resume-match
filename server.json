@@ -1,18 +1,18 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.ouxxyy/jd-resume-match",
-  "description": "Deterministic resume-vs-JD evidence matcher and line-cited audit (local stdio MCP).",
+  "description": "Local resume evidence matching and public Chinese career news, job changes and salary benchmarks.",
   "repository": {
     "url": "https://github.com/ouxxyy/jd-resume-match",
     "source": "github",
     "subfolder": "mcp"
   },
-  "version": "0.1.0",
+  "version": "0.2.0",
   "packages": [
     {
       "registryType": "pypi",
       "identifier": "jd-resume-match-mcp",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "runtimeHint": "uvx",
       "transport": {
         "type": "stdio"
